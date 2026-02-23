@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw DroidClaw Bridge"
+  short_description: "Self-host and operate DroidClaw from OpenClaw"
+  default_prompt: "Use $openclaw-droidclaw-bridge to self-host DroidClaw, connect Android devices, and run goals safely from OpenClaw."

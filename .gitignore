@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Runtime artifacts
+*.log
+logs/
+pids/
+.tmp/
+
+# Local env/secrets
+.env
+.env.*
+!.env.example
